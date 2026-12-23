@@ -5,14 +5,18 @@ This installer doesn't change the Windows on your computer in any way, it just a
 
 🥇🥇🥇
 
-Ez a telepítő semmiben sem változtatja meg a gépeden lévő Windowst (akár 10, akár 11), csupán lehetővé teszi, hogy a gép bekapcsolásakor válassz a Q4OS Linux, vagy a megszokott Windows rendszer közül, ezzel egymás mellett tudod használni ezeket.
+Ez a telepítő semmiben sem változtatja meg a gépeden lévő Windowst (akár 10, akár 11), csupán lehetővé teszi, hogy a gép bekapcsolásakor válassz a Q4OS Linux, vagy a megszokott Windows rendszer közül, ezzel **egymás mellett tudod használni ezeket**.
 
-1. **Newest version download recommended:** / A **legújabb ajánlott verzió innen is letölthető**: <a href="https://drive.google.com/file/d/15vGkRa248PC-F2gqXBuYgA26vfCaSrnJ/view?usp=sharing">Download Q4OS-winsetup my Drive</a>
-**OR** Go to website or up on list and download zip. / **VAGY** a https://q4os.org/dnt_download.html?target=7 címről (*Installer for Windows*), ill. itt fent, a fájlok közül is letöltheted a <tt>q4os-winsetup zip</tt>-et. English help to install/ angol nyelvű telepítési útmutató : https://q4os.org/dqa014.html
+1. **Newest version download recommended:** / A **legújabb ajánlott verzió innen is letölthető**:
+https://q4os.org/dnt_download.html?target=7 címről (*Installer for Windows*)
+
+or Google Drive/ vagy Google Drive innen:
+<a href="https://drive.google.com/file/d/15vGkRa248PC-F2gqXBuYgA26vfCaSrnJ/view?usp=sharing">Download Q4OS-winsetup my Drive</a>
+English help to install/ angol nyelvű telepítési útmutató : https://q4os.org/dqa014.html
    
 2. Extract, and click to install q4os-winsetup.exe / Bontsd ki, és klikkelj a telepítéshez a **q4os-winsetup.exe** -re (a felugró *figyelmeztető ablak*ban klikkelj a *További információ*, majd a *Mégis telepítem* szövegre)
 
-3. Enjoy. / Élvezd. 😀 
+4. Enjoy. / Élvezd. 😀 
    
 ## ❓❓❓ Why / Miért
  Newest version on Debian13 linux... / A Q4OS újabb verzió egy Debian13 alapú linux disztró.
@@ -35,8 +39,9 @@ HU: Az install/telepítő ablakban (2. képen) a language/nyelv beállításnál
 ## ✴️ Q4OS előnyök 
 - ✅ apró beállításokkal Windowshoz hasonlóvá varázsolható a felülete, így a Windowsról áttérők is könnyen és azonnal eligazodnak rajta;
 - ✅ a többi linuxhoz hasonlóan tárolóból (Szoftver centerből) tölthetők le programok (tízezerszám), nem kell a neten keresgélni;
-- ✅ minden (is!) ingyenes, és biztonságos, előtérben a személyes adatok védelmével - a q4 semmit nem oszt meg a neten, ha nem akarod...;
+- ✅ minden (is!) ingyenes, és biztonságos, előtérben a személyes adatok védelmével - a Q4 semmit nem oszt meg a neten, ha nem akarod...;
 - ✅ szinte végtelen a testreszabhatósága.
+- 🟩 + előny, hogy a Q4OS linux **rendszeren belül** pár kattintással telepíthető a **Waydroid alkalmazás**, amely teljesértékű **android rendszerként** stabilan működik (PC-n, notebook-on, stb)... Tehát egyszerre két kiváló op.rendszer is működik egyben!
 
 Hátrányok? Én nem találtam. ❌
 
