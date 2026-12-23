@@ -1,5 +1,8 @@
 # Q4OS Linux and Windows 11<sup>(or 10)</sup>
 
+<img width="250" height="201" alt="image" src="https://github.com/user-attachments/assets/28d9f6c7-96dc-4abc-9d58-e296304038eb" />
+
+
 ## ❓❓❓ How (eng) / Hogyan (magyar)
 This installer doesn't change the Windows on your computer in any way, it just allows you to choose between Q4OS Linux or the usual Windows system when you turn on the computer, so you can use them side by side. / 
 
