@@ -14,10 +14,10 @@ Ez a telepítő semmiben sem változtatja meg a gépeden lévő Windowst (akár 
 https://q4os.org/dnt_download.html?target=7 címről (*Installer for Windows*)
 
 or Google Drive/ vagy Google Drive innen:
-<a href="https://drive.google.com/file/d/15vGkRa248PC-F2gqXBuYgA26vfCaSrnJ/view?usp=sharing">Download Q4OS-winsetup my Drive</a>
+<a href="https://drive.google.com/file/d/1mW8O6Z45DVsXw9AF_BYciVkDUzEUg0eZ/view?usp=sharing">Download Q4OS-winsetup 6.11 my Drive</a>
 English help to install/ angol nyelvű telepítési útmutató : https://q4os.org/dqa014.html
    
-2. Extract, and click to install q4os-winsetup.exe / Bontsd ki, és klikkelj a telepítéshez a **q4os-winsetup.exe** -re (a felugró *figyelmeztető ablak*ban klikkelj a *További információ*, majd a *Mégis telepítem* szövegre)
+2. Extract, and click to install q4os-winsetup.exe / Bontsd ki a tömörített állományt, és klikkelj a telepítéshez a **q4os-winsetup.exe** -re (a felugró *figyelmeztető ablak*ban klikkelj a *További információ*, majd a *Mégis telepítem* szövegre)
 
 4. Enjoy. / Élvezd. 😀 
    
